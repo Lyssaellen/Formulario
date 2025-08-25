@@ -1,0 +1,79 @@
+/* Estilização básica do corpo da página */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #caa2f0; /* Roxo bem claro para o fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 450px;
+    max-width: 90%;
+    text-align:center;
+}
+h1 {
+    color: #85027a; /* Um roxo escuro para o título */
+    margin-bottom: 10px;
+    font-family: fantasy;
+    font-weight: 600;
+}
+p {
+    color:  #6a5acd; /* Um roxo médio para o subtítulo */
+    margin-bottom: 30px;
+    font-weight: 500;
+    font-family: fantasy;
+}
+/* Agrupamento de cada campo do formulário */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+label {
+    font-family: fantasy;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 300;
+    color: #85027a;
+}
+/* Estilo dos campos de entrada (input e select) */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select {
+    width: calc(100% - 20px);
+    padding: 5px;
+    border: 1px solid #6a5acd;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+input:focus, select:focus {
+    border-color: #6a5acd; /* Roxo mais forte ao focar */
+    outline: none; /* Remove a borda de foco padrão do navegador */
+}
+/* Estilo do botão de envio */
+button {
+    background-color: #6a5acd; /* Cor do botão */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    width: 100%;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button:hover {
+    background-color: #4b0082; /* Mudar a cor ao passar o mouse */
+    transform: translateY(-2px); /* Efeito de "levantar" o botão */
+}
